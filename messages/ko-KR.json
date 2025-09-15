@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "title" : "소스방",
+    "gnbs": {
+      "products": "마켓",
+      "pricing": "요금제",
+      "login": "로그인",
+      "become-seller": "판매자 등록"
+    }
+  },
+  "MainPage": {
+    "title": "국내최대 피그마 마켓, 소스방",
+    "description": "2026년 10월까지 무료로 만나보세요!",
+    "products": "둘러보기",
+    "updateList": "최신 업데이트"
+  },
+  "ProductPage": {
+    "title": "소스 마켓",
+    "Panel": {
+      "category": "카테고리",
+      "price": "가격",
+      "sort": "정렬"
+    },
+    "Sort": {
+      "newest": "최신순",
+      "popular": "인기순",
+      "lowPrice": "낮은 가격순",
+      "highPrice": "높은 가격순"
+    }
+  },
+  "ProductDetailPage": {
+    "detail": "상세 정보"
+  },
+  "PricingPage": {
+    "title": "심플한 요금제로 시작하세요",
+    "description": "필요한 만큼만 선택하고, 언제든지 변경할 수 있습니다. 무료로 시작하고 비즈니스 성장에 맞춰 업그레이드하세요.",
+    "Plan1": {
+      "title": "무료",
+      "price": "0",
+      "ad1": "모든 무료 다운로드 이용가능",
+      "ad2": "하루 최대 3개 파일 다운로드 가능",
+      "ad3": "개인 프로젝트 사용 가능",
+      "start": "무료로 시작하기"
+    },
+    "Plan2": {
+      "title": "개인/프리랜서",
+      "price": "9900",
+      "ad1": "모든 다운로드 이용가능",
+      "ad2": "무제한 파일 다운로드",
+      "ad3": "상업적 사용 가능",
+      "start": "구독 시작하기"
+    }
+  },
+  "Login": {
+    "title": "소스방 시작하기",
+    "description": "국내 최대 피그마 마켓, 소스방에 오신 것을 환영합니다",
+    "startWithEmail": "이메일로 시작하기",
+    "startWithGoogle": "구글계정으로 시작하기"
+  },
+  "BecomeSeller" : {
+    "title" : "내가 가지고 있는 피그마 소스들<br></br>이제 소스방에서 판매하여 수익을 창출해보세요!",
+    "description": "당신의 창의적인 피그마 소스로 새로운 수익을 창출하세요.<br></br>소스방에서는 누구나 판매자가 될 수 있습니다.",
+    "Ad1": {
+      "title": "간편한 등록",
+      "description": "복잡한 절차 없이 빠르게 판매자 등록을 완료하고 바로 판매를 시작하세요."
+    },
+    "Ad2": {
+      "title": "안전한 거래",
+      "description": "검증된 결제 시스템과 고객 지원으로 안전하고 신뢰할 수 있는 거래 환경을 제공합니다."
+    },
+    "Ad3": {
+      "title": "수익 창출",
+      "description": "당신의 피그마 소스로 지속적인 수익을 창출하세요. 판매가 발생할 때마다 수익이 발생합니다."
+    },
+    "button": "판매자 등록하기"
+},
+  "Common": {
+    "download": "다운로드",
+    "month": "월"
+  }
+}
